@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tecnologia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/tailwindcss">
+      @layer utilities {
+        .group:focus-within .group-hover\:block {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body class="h-full bg-gray-900">
+    <div id="app">
+      <header class="relative w-full h-[80vh] overflow-hidden">
+        <video
+          class="absolute top-0 left-0 w-full h-full object-cover opacity-80 z-0"
+          autoplay
+          loop
+          muted
+          playsinline
+        >
+          <source src="/public/62216-502889164_small.mp4" type="video/mp4" />
+        </video>
+
+        <nav
+          class="relative z-20 bg-neutral-900/70 backdrop-blur-md text-gray-100 rounded-full mx-auto mt-6 px-4 sm:px-6 py-3 flex items-center justify-between w-[95%] shadow-lg"
+        >
+          <h1 class="text-xl font-semibold tracking-wide">servicios_</h1>
+
+          <button
+            id="menu-toggle"
+            class="sm:hidden p-2 rounded-full border border-neutral-700 hover:border-green-700 transition-colors duration-200"
+            aria-label="Abrir menú"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16m-7 6h7"
+              ></path>
+            </svg>
+          </button>
+
+          <ul class="hidden sm:flex items-center space-x-3">
+            <li>
+              <a
+                href="./index.html"
+                class="px-3 py-2 sm:px-5 sm:py-2 rounded-full border border-neutral-700 hover:border-green-700 transition-colors duration-200"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="./page/nosotros.html"
+                class="px-3 py-2 sm:px-5 sm:py-2 rounded-full border border-neutral-700 hover:border-green-700 transition-colors duration-200"
+                >Nosotros</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div
+          class="absolute inset-0 flex flex-col justify-center items-center text-center text-white z-10 p-4"
+        >
+          <h2
+            class="text-3xl sm:text-5xl font-extrabold text-white drop-shadow-[0_4px_8px_rgba(0,0,0,0.6)]"
+          >
+            🚀 Bienvenido a <span class="text-blue-300">servicios_</span>
+          </h2>
+
+          <p
+            class="mt-4 text-base sm:text-xl max-w-sm sm:max-w-xl text-gray-100 drop-shadow-[0_4px_8px_rgba(0,0,0,0.6)]"
+          >
+            Impulsamos tu negocio con
+            <span class="font-semibold text-blue-200"
+              >soluciones digitales creativas</span
+            >, modernas y adaptadas a tus necesidades. ¡Transforma tus ideas en
+            resultados reales!
+          </p>
+        </div>
+      </header>
+
+      <main class="bg-gray-900">
+        <div
+          class="flex flex-col justify-center items-center h-auto sm:h-[80vh] bg-gradient-to-b from-green-400 to-green-600 text-neutral-900 py-10 sm:py-0"
+        >
+          <div class="text-center mb-8 px-4">
+            <h2 class="text-2xl sm:text-4xl font-extrabold mb-3 drop-shadow-md">
+              ¿No tenés tiempo para hacer tu proyecto de IT?
+            </h2>
+
+            <p class="text-base sm:text-lg font-medium max-w-xl mx-auto">
+              Nosotros nos encargamos de hacerlo realidad con soluciones ágiles,
+              modernas y eficientes.
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col sm:flex-row items-center justify-center gap-5 sm:gap-10 px-4"
+          >
+            <div
+              class="bg-white rounded-2xl shadow-lg p-5 flex items-center gap-5 hover:scale-105 transition-transform duration-300 w-full sm:w-[320px]"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png"
+                alt="Desarrollo"
+                class="w-12 h-12 sm:w-16 sm:h-16 object-contain"
+              />
+              <div>
+                <h3 class="text-xl font-semibold">Desarrollo Web</h3>
+                <p class="text-sm text-neutral-600">
+                  Creamos sitios y sistemas modernos adaptados a tu negocio.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl shadow-lg p-5 flex items-center gap-5 hover:scale-105 transition-transform duration-300 w-full sm:w-[320px]"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/2721/2721271.png"
+                alt="Soporte"
+                class="w-12 h-12 sm:w-16 sm:h-16 object-contain"
+              />
+              <div>
+                <h3 class="text-xl font-semibold">Soporte IT</h3>
+                <p class="text-sm text-neutral-600">
+                  Acompañamos tus procesos tecnológicos día a día.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl shadow-lg p-5 flex items-center gap-5 hover:scale-105 transition-transform duration-300 w-full sm:w-[320px]"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/3239/3239958.png"
+                alt="Consultoría"
+                class="w-12 h-12 sm:w-16 sm:h-16 object-contain"
+              />
+              <div>
+                <h3 class="text-xl font-semibold">Consultoría</h3>
+                <p class="text-sm text-neutral-600">
+                  Te asesoramos en estrategias digitales y transformación IT.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section
+          class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 py-20 px-8 md:px-20"
+        >
+          <div
+            class="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12"
+          >
+            <div class="w-full md:w-1/2 text-white">
+              <h2
+                class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight drop-shadow-lg"
+              >
+                Nuestro equipo impulsa la innovación
+              </h2>
+              <p class="text-lg mb-6 text-indigo-100">
+                Trabajamos con pasión, tecnología y creatividad para ofrecer
+                soluciones que transforman negocios.
+              </p>
+
+              <ul class="space-y-3 text-indigo-50">
+                <li class="flex items-start gap-3">
+                  <span class="bg-white/20 p-1 rounded-full mt-1">✨</span>
+                  <span>Profesionales con visión y compromiso.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="bg-white/20 p-1 rounded-full mt-1">🚀</span>
+                  <span>Innovación en cada proyecto.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="bg-white/20 p-1 rounded-full mt-1">🤝</span>
+                  <span>Colaboración y comunicación efectiva.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="bg-white/20 p-1 rounded-full mt-1">📈</span>
+                  <span>Resultados que superan expectativas.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="w-full md:w-1/2 relative">
+              <div class="rounded-3xl overflow-hidden shadow-2xl">
+                <img
+                  src="./public/premium_photo-1664474834472-6c7d1e3198e2.jfif"
+                  class="w-full h-auto object-cover"
+                />
+              </div>
+
+              <div
+                class="absolute -top-6 -right-6 w-24 h-24 bg-white/20 rounded-full blur-xl"
+              ></div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="bg-gray-900 text-gray-300 py-10 mt-20">
+        <div
+          class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8"
+        >
+          <div>
+            <h2 class="text-2xl font-bold text-white mb-3">servicios_</h2>
+            <p class="text-gray-400 text-sm">
+              Soluciones digitales innovadoras para hacer crecer tu negocio.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-3">
+              Enlaces útiles
+            </h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="./page/servicios.html"
+                  class="hover:text-white transition"
+                  >Servicios</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-3">Contáctanos</h3>
+            <p class="text-gray-400 text-sm">📍 Buenos Aires, Argentina</p>
+            <p class="text-gray-400 text-sm">📧 contacto@servicios.com</p>
+            <p class="text-gray-400 text-sm">📞 +54 11 8921 0912</p>
+            
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-700 mt-10 pt-5 text-center text-sm text-gray-500"
+        >
+          © 2025 servicios_. Todos los derechos reservados.
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
